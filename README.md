@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi, I'm Tymur Skochylov
 
-<!--
-**SkyLestor/SkyLestor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Fullstack & Applied AI Engineer based in Bulgaria (Remote). I have 1.5+ years of commercial web development experience building FinTech platforms, internal CRM/ERP systems, and production AI tools, with a prior 2-year background in C# and Unity architecture.
 
-Here are some ideas to get you started:
+Most of my recent commercial work lives in private repositories.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### What I work on
+- **Production AI & RAG Systems:** Building permission-aware AI assistants and automated data pipelines (OpenAI and Claude APIs, PostgreSQL/pgvector) with server-side access control, cost limits, and automated output verification.
+- **Fullstack Web & FinTech:** Developing financial web platforms, internal CRM/ERP modules, and external API integrations across PHP (Laravel), Python (FastAPI), and React/TypeScript.
+
+#### Core Stack
+- **Backend:** PHP (Laravel), Python (FastAPI), REST APIs, PHPUnit
+- **Frontend:** React, TypeScript, JavaScript, Alpine.js
+- **Databases & Infra:** PostgreSQL (pgvector), MySQL, Docker, Git
+- **AI & Tooling:** OpenAI API, Claude API, Hybrid RAG, Claude Code
+
+#### Contact
+- LinkedIn: [linkedin.com/in/tymur-skochylov](https://www.linkedin.com/in/tymur-skochylov)
+- Telegram: [@tymur_skochylov](https://t.me/tymur_skochylov)
+- Email: tymur.skochylov@gmail.com
